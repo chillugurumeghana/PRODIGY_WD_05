@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌦 Weather App</h2>
+</nav>
+
+<div class="container">
+  <div class="card">
+
+    <div class="search">
+      <input type="text" id="city" placeholder="Enter city name">
+      <button onclick="getWeather()">🔍</button>
+    </div>
+
+    <!-- RECENT SEARCHES -->
+    <div class="history" id="history"></div>
+
+    <div id="loader" class="loader">Loading...</div>
+
+    <div class="weather-main" id="weather" style="display:none;">
+
+      <div class="top-section">
+        <img id="icon" class="weather-big" />
+        <div>
+          <div class="city" id="cityName"></div>
+          <div class="status" id="status"></div>
+          <div class="temperature" id="temp"></div>
+        </div>
+      </div>
+
+      <!-- EXTRA DETAILS -->
+      <div class="mini-cards">
+        <div class="mini-card">💧 <span id="humidity"></span><small>Humidity</small></div>
+        <div class="mini-card">🌬 <span id="wind"></span><small>Wind</small></div>
+        <div class="mini-card">🌡 <span id="feels"></span><small>Feels Like</small></div>
+        <div class="mini-card">☁ <span id="clouds"></span><small>Clouds</small></div>
+        <div class="mini-card">🌡 <span id="pressure"></span><small>Pressure</small></div>
+        <div class="mini-card">👁 <span id="visibility"></span><small>Visibility</small></div>
+      </div>
+
+      <!-- 7 DAY FORECAST -->
+      <h3 style="margin-top:20px;">7-Day Forecast</h3>
+      <div id="forecast" class="forecast"></div>
+
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
